@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **scuruchima1/scuruchima1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -13,4 +11,14 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
+
+I'm a third-year student studying computer science at the university of Illinois at Urbana-Champaign
+
+🔭 I’m currently working on **React + Three.js web apps** for interactive 3D experiences
+🌱 I’m learning **Swift & CoreML** for iOS apps with on-device ML
+👯 I’m looking to collaborate on **open-source projects involving AR/VR and 3D visualization**
+⚡ Fun fact: I love **e-paper gadgets and desk accessories** 🖤
+
 -->
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi%2C+I'm+Steven!)](https://git.io/typing-svg)
