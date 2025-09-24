@@ -22,3 +22,5 @@ I'm a third-year student studying computer science at the university of Illinois
 -->
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi%2C+I'm+Steven!)](https://git.io/typing-svg)
+
+## Feel free to check out my past and current projects! ## 
